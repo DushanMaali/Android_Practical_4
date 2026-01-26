@@ -7,4 +7,46 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+
+    <color name="colorPrimary">#0c4a6e</color>
+
+<!--    transparent-->
+    <color name="colorPrimary2_50">#80581c87</color>
+    <color name="colorPrimary2_30">#4D581c87</color>
+    <color name="colorPrimary2_20">#33581c87</color>
+
+    <!-- TRANSPARENT GRAY COLORS -->
+    <color name="gray_100">#FF808080</color>   <!-- 100% visible -->
+    <color name="gray_90">#E6808080</color>    <!-- 90% -->
+    <color name="gray_80">#CC808080</color>    <!-- 80% -->
+    <color name="gray_70">#B3808080</color>    <!-- 70% -->
+    <color name="gray_60">#99808080</color>    <!-- 60% -->
+    <color name="gray_50">#80808080</color>    <!-- 50% -->
+    <color name="gray_40">#66808080</color>    <!-- 40% -->
+    <color name="gray_30">#4D808080</color>    <!-- 30% -->
+    <color name="gray_25">#40808080</color>    <!-- 25% -->
+    <color name="gray_20">#33808080</color>    <!-- 20% -->
+    <color name="gray_10">#1A808080</color>    <!-- 10% -->
+    <color name="gray_0">#00808080</color>     <!-- Fully transparent -->
+
+    <!-- TRANSPARENT #f0f9ff COLORS -->
+    <color name="blue_100">#FFF0F9FF</color>   <!-- 100% visible -->
+    <color name="blue_90">#E6F0F9FF</color>    <!-- 90% -->
+    <color name="blue_80">#CCF0F9FF</color>    <!-- 80% -->
+    <color name="blue_70">#B3F0F9FF</color>    <!-- 70% -->
+    <color name="blue_60">#99F0F9FF</color>    <!-- 60% -->
+    <color name="blue_50">#80F0F9FF</color>    <!-- 50% -->
+    <color name="blue_40">#66F0F9FF</color>    <!-- 40% -->
+    <color name="blue_30">#4DF0F9FF</color>    <!-- 30% -->
+    <color name="blue_25">#40F0F9FF</color>    <!-- 25% -->
+    <color name="blue_20">#33F0F9FF</color>    <!-- 20% -->
+    <color name="blue_10">#1AF0F9FF</color>    <!-- 10% -->
+    <color name="blue_0">#00F0F9FF</color>     <!-- Fully transparent -->
+
+
+    <!-- SYSTEM TRANSPARENT -->
+    <color name="transparent">@android:color/transparent</color>
+
+    <color name="sky_50">#f0f9ff</color>
 </resources>
